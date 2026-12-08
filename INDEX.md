@@ -9,6 +9,8 @@ Entry point for people and AI assistants. Read the smallest relevant set of docu
 | [Overview](architecture/overview.md) | Conceptual layers and context flow |
 | [Roadmap](architecture/roadmap.md) | Stages and completion criteria |
 | [Skill standard](standards/skill-standard.md) | Initial portable skill contract |
+| [Sort labels](skills/sort-labels/SKILL.md) | First bounded skill with explicit ordering and error behavior |
+| [Synthetic evaluation](examples/sort-labels/evaluation.md) | Fixtures and a reproducible host evaluation procedure |
 | [Contributing](CONTRIBUTING.md) | Contribution and publication checks |
 | [License](LICENSE) | MIT terms |
 

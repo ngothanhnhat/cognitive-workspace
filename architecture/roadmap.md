@@ -8,9 +8,11 @@ Deliver README, INDEX, architecture principles and overview, this roadmap, an in
 
 Completion: documents agree on scope, relative links resolve, examples are synthetic, and publication contains no private context.
 
-## Reusable skills — next
+## Reusable skills — initial example available
 
 Design one small skill using the standard and a synthetic fixture.
+
+The first example is [sort-labels](../skills/sort-labels/SKILL.md), with [synthetic fixtures and an evaluation procedure](../examples/sort-labels/evaluation.md). Independent host evaluation remains pending.
 
 Completion: inputs, outputs, failure behavior, and quality checks are explicit; another reader can reproduce the example without private data or credentials.
 

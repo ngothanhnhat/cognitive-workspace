@@ -17,7 +17,7 @@ Help individuals carry reusable ways of working across AI tools while keeping th
 
 Read [INDEX.md](INDEX.md) for the documentation map, then the [architecture overview](architecture/overview.md) and [skill standard](standards/skill-standard.md).
 
-**Status: Foundation v0.1 — documentation only.** No runtime, MCP server, orchestration engine, database, or provider integration is implemented. Portability is a design goal, not a verified compatibility claim.
+**Status: Foundation v0.1 with a first instructional skill.** Try [sort-labels](skills/sort-labels/SKILL.md) with its [synthetic evaluation cases](examples/sort-labels/evaluation.md). No runtime, MCP server, orchestration engine, database, or provider integration is implemented. Portability is a design goal, not a verified compatibility claim.
 
 ## Public boundary
 
