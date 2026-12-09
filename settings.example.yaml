@@ -1,0 +1,7 @@
+# Synthetic public example; store actual settings privately outside this checkout.
+language:
+  explain: vi
+  publish: en
+skills:
+  review-pr:
+    mode: auto

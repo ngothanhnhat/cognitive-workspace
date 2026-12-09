@@ -12,7 +12,7 @@ Completion: documents agree on scope, relative links resolve, examples are synth
 
 Design one small skill using the standard and a synthetic fixture.
 
-The first example is [sort-labels](../skills/sort-labels/SKILL.md), with [synthetic fixtures and an evaluation procedure](../examples/sort-labels/evaluation.md). Independent host evaluation remains pending.
+The first example is [sort-labels](../skills/sort-labels/SKILL.md), with [synthetic fixtures and an evaluation procedure](../examples/sort-labels/evaluation.md). The [review-pr skill](../skills/review-pr/SKILL.md) now specifies evidence-based review, shared settings, optional independent review, and an explicit publication boundary. Its [synthetic scenarios](../examples/review-pr/evaluation.md) are available. Independent host evaluation remains pending.
 
 Completion: inputs, outputs, failure behavior, and quality checks are explicit; another reader can reproduce the example without private data or credentials.
 

@@ -11,6 +11,10 @@ Entry point for people and AI assistants. Read the smallest relevant set of docu
 | [Skill standard](standards/skill-standard.md) | Initial portable skill contract |
 | [Sort labels](skills/sort-labels/SKILL.md) | First bounded skill with explicit ordering and error behavior |
 | [Synthetic evaluation](examples/sort-labels/evaluation.md) | Fixtures and a reproducible host evaluation procedure |
+| [Review PR](skills/review-pr/SKILL.md) | Evidence-backed review, optional independent reviewer, explicit send |
+| [Shared settings](standards/settings.md) | Language and mode precedence, schema, private storage |
+| [Mobile review](guides/mobile-review.md) | Phone chat flow and host capability requirements |
+| [PR evaluation](examples/review-pr/evaluation.md) | Synthetic review and publication scenarios |
 | [Contributing](CONTRIBUTING.md) | Contribution and publication checks |
 | [License](LICENSE) | MIT terms |
 
